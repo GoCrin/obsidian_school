@@ -61,3 +61,59 @@ Was schaut sich die an
 stateful - inspection vs stateless inspection 
 
 das der versteht was eine verbindung ist
+
+---
+
+# Take 2
+
+
+| Src | Dest | Von VLAN         | Zu VLAN          | Protocol |
+| --- | ---- | ---------------- | ---------------- | -------- |
+| Any | 80   | User / IT-Admins | Server           | TCP      |
+| Any | 443  | User / IT-Admins | Server           | TCP      |
+| 80  | Any  | Server           | User / IT-Admins | TCP      |
+| 443 | Any  | Server           | User / IT-Admins | TCP      |
+| 8   | 0    | User / IT-Admins | Server           | ICMP     |
+| 0   | 0    | Server           | User / IT-Admins | ICMP     |
+| Any | 22   | IT-Admins        | Server           | TCP      |
+| 22  | Any  | Server           | IT-Admins        | TCP      |
+
+# Stateful-Firewall
+
+Verwendet IP, Port und TCP Header Daten um aufgebaute Verbindungen zu erkennen.
+
+mikrotik
+```
+/system/identity/set name=Router1
+/ip/firewall/filter/add action=reject chain=input
+/ip/firewall/filter/add action=reject chain=output
+/ip/firewall/filter/add action=reject chain=forward
+/ip/firewall/filter/add action=accept chain=input src-address=192.168.20.0/24 in-interface=ether3 protocol=icmp icmp-options=8:0
+
+/ip/firewall/filter/move numbers=4 destination=0
+/ip/firewall/filter/add action=accept chain=output connections-state=established,related
+```
+
+cisco?
+```
+int gi3/0
+ip address 10.0.10.1
+no shut
+
+! wiederholen für die anderen interfaces
+! 0-99 Standard Acl (Source address filtering only)
+! >=100 Extendend Acl (+ Ports und so)
+
+end
+ip access-list extended 101
+do show ip acce 101
+deny ip any any ! gilt so noch nicht, man muss acl noch an interface hängen
+permit ip 192.168.10.0 0.0.0.255 host 10.0.10.10 eq 80
+permit ip 192.168.10.0 0.0.0.255 host 10.0.10.10 eq 443
+```
+
+
+IP-Tables (Im Router)
+Input: Was mich selbst als Ziel hat 
+Output: Alles was von mir Ausgeht
+Forward: Alles was durch den Router durchgeht

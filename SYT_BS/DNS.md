@@ -53,6 +53,10 @@ Diese Attacke nennt sich DNS Amplification attack
 
 Zonen Betreuer: liefern nur antworten für die
 
+# Reverslookup
+
+Wer hat 91.114.39.20? Man schreibt auf 20.39.114.91.in-addr.arpa und macht einen normalen lookup damit.
+
 
 ### Server auf Linux installieren
 

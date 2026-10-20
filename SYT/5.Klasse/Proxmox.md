@@ -9,12 +9,15 @@ Shared: ist es dafür gedacht, dass mehrere gleichzeitig darauf zugreifen
 Snapshots: Kann man den zustand einer virtuellen Maschine speichern
 
 festplatten auf raid none
-zfs 1
+zfs mit der Option RAID 1
 
 LACP auf linux (nic0, nic1)
 virtuellen switch der vlan aware ist
 2 virtuelle Maschinen (in unterschiedlichen vlans)
 
-- NetworkManager (graphisch oder /etc/NetworkManager)
+Arten Netzwerkschnittstellen zu managen:
+
+- NetworkManager (grafisch oder /etc/NetworkManager)
 - ifup /etc/network/interfaces
 - netplan
+

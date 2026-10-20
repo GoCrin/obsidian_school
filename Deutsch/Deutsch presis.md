@@ -27,3 +27,11 @@ Anwalt
 - Jus studium; 5 Jahre praktische Berufsbildung (davon min. 7 Monate bei Gericht oder Staatsanwaltschaft und min. 3 Jahre in Kanzlei eines Rechtsanwaltes)
 - Auf schwächere niedertreten (eg. Bricks and minifigs -> Reckless ben mundtot machen)
 
+
+
+| Frage                                               | Antwort                                                                |
+| --------------------------------------------------- | --------------------------------------------------------------------- |
+| Worum geht es in diesem Spiel                       | Versklavung von Tieren und Furri                                       |
+| Welche Erfolge hat dieses Spiel (weltweit) erreich Wurd von Nintendo verklagt, 40 mil. Spieler, über 2 mil. gleichzeitig r,  |
+| Was gefällt mir an diesem Spiel                     | Die Ausbeutung von simulierten Lebew                                   |
+

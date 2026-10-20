@@ -32,4 +32,8 @@ Data Science:
 - R: Statistik
 - Knime: Workflow
 
+Data Science:
+- ML
+	1. quantitative Vorhersagen (lineare regression)
+	2. Clustering, Gruppierung
 
