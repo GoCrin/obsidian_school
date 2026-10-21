@@ -2,6 +2,8 @@
 
 [[Dijkstra-Algorythmus]]
 
+> **Dijkstra löst das Problem** der kürzesten Pfade, indem er einen kürzesten Pfad zwischen dem gegebenen Startknoten und einem anderen Knoten in einen kantengewichteten Graphen berechnet.
+
 Ein kürzester Pfad ist ein Pfad zwischen zwei unterschiedlichen Knoten eines Graphen der die minimale Länge bezüglich der Kantengewichtsfunktion hat. Der Algorithmus von Dijkstra löst das Problem der kürzesten Pfade, indem er einen kürzesten Pfad zwischen dem gegebenen Startknoten und einem anderen Knoten in einen Kantengewichteten Graphen berechnet.
 
 ```

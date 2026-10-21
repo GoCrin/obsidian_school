@@ -110,6 +110,8 @@ do show ip acce 101
 deny ip any any ! gilt so noch nicht, man muss acl noch an interface hängen
 permit ip 192.168.10.0 0.0.0.255 host 10.0.10.10 eq 80
 permit ip 192.168.10.0 0.0.0.255 host 10.0.10.10 eq 443
+
+access-list 101 permit ip 192.168.10.0 0.0.0.255 host 10.0.10.10 eq 80
 ```
 
 

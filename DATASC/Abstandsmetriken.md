@@ -42,7 +42,7 @@ Flugzeug
 
 Viele Algorithmen reagieren "**allergisch**" auf derartige Unausgewogenheiten!
 
-==Z-Sore:==
+==Z-Sore:== (auch Z-Wert, Standard-Scaler)
 $\sigma$ ... Standardabweichung (durchschnittliche Abweichung zum Mittelwert)
 $$Z = \frac{x - \overline{x}}{\sigma}$$
 - Z-Wert
@@ -89,3 +89,49 @@ Allgemeiner Ablauf des Algorithmus:
 
 orchideen-wien.at/was-sind-orchideen
 was sind Sepale, Petale
+
+im ML werden Merkmale mit X benennt & Labels mit Y
+
+## DBScan-Algorithmus
+Um Clustern und zum Erkennen von Ausreißern
+DB = Density Based (Dichte basiert)
+nicht erforderlich die Anzahl der Cluster festzulegen => ergibt sich automatisch!
+nichtsdestotrotz 2 Parameter:
+1. Midestanzahl von Datenpunkten (MinPts)
+2. Radius $\epsilon$, definiert den Bereich, der um den Datenpunkt herum analysiert wird
+
+Datenpunkte werden in 3 Kategorien engeteilt:
+1. **Kernpunkte**: Punkte die mindestens MinPts Nachbarn innerhalb des Radius von $\epsilon$ haben.
+2. **Randpunkte**: Punkte, die innerhalb des $\varepsilon$-Radius eines Kernpunkts liegen, aber selbst nicht genügend Nachbarn haben, um Kernpunkte zu sein.
+3. **Rauschpunkte**: Punkte, die weder Kern- noch Randpunkte sind & als Ausreißer betrachtet werden.
+
+![[Pasted image 20261020092107.png]]
+
+### Ablauf
+
+Der Algorithmus:
+1. Wähle einen unbesuchten Datensatz aus.
+2. Bestimme die $\varepsilon$-Nachbarschaft des Punktes - Welche Punkte sind innerhalb des Radius $\varepsilon$ vorhanden?
+3. Wenn die Anzahl der gefundenen Nachbarn größer oder gleich den MinPts ist, dann makiere den Punkt als Kernpunkt & erstelle einen neuen Cluster.
+4. Füge alle Punkte in der $\varepsilon$-Nachbarschaft zum Cluster hinzu
+5. Wiederhole den Prozess für jeden Punkt im Cluster, bis keine neuen Punkte mehr hinzugefügt werden können.
+6. Wiederhole die Schritte 1-5 bis kein Punkt mehr unbesucht ist.
+7. Alle Punkte, die zu wenige Nachbarn haben um einen Cluster zu bilden sind Rauschpunkte, also Ausreißer
+
+### Nachteile von DBScan
+
+- wenn die Punktedichte stark variiert -> Scatter Diagramme helfen bei der Einschätzung
+- Rechenaufwand ist relativ hoch
+- empfindlich bei der Wahl der sogenannten "Hyperparameter": $\varepsilon$ & MinPts
+
+
+### Einsatz
+
+- Bilder auf Basis ihrer Farbintensitäten bzw. Farbwerte segmentieren
+- zw Anomalieerknnung (= Ausreißererkennung) bei Finanzdaten, im Netzwerkverkehr oder in Produktionsprozessen
+- Analyse von Geodaten, Erdbebendaten, Verarbeitung von Pfalnzendaten, ...
+
+---
+
+Quellen:
+- "Pasted image 20261020092107.png": [www.geeksforgeeks.org](https://www.geeksforgeeks.org/machine-learning/dbscan-clustering-in-ml-density-based-clustering/)

@@ -41,4 +41,15 @@
 - speculate about future trends?
 	- outsourcing, Ai → IT skills, media literacy, social engineering, lifelong-learning, cybersecurity, main jobs more important, automation, off-shoring,
 - how to prepare for and adapt to the changes?
-	- attend vocational school → graduates may be more sought-after, complete certificates, no felonies, separate social media from your personal life, focus on soft skills, LinkedIn, 
+	- attend vocational school → graduates may be more sought-after, complete certificates, no felonies, separate social media from your personal life, focus on soft skills, LinkedIn,
+
+## Interaction Changes in the world of work
+- analyse why women are still outnumbered by men in technical fields
+	- scared, no role models, traditional gender roles, don't think they are good enough in <span style="font-variant:small-caps;">stem</span> subjects, lack of interest, men tend to hire men, not enough support tailored to them
+- ways of supporting female students at our school
+	- regular meetings, networking events, free products, special tutoring, campaigns against sexism, anonymous reporting platform, mentoring, mediation
+- skills + qualifications companies expect from vocational college graduates
+	- AI prompting, Communication- & Presentation-skills, empathetic
+
+$\varepsilon$ 
+$$\Im \nexists \square \blacksquare \triangle \vee$$

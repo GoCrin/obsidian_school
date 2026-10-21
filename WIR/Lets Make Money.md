@@ -1,3 +1,11 @@
+Hayek = Ökonom => Neoliberalismus 20. Jh.
+
+deregulieren
+liberalisierung
+steuermaßnahmen reduzieren
+privatisierung, staatlicher Betriebe
+
+
 # Arbeitsblatt zum Film „Let's Make Money“
 
 ### 1. Welche Auswirkungen haben internationale Finanz- und Investitionsströme auf Menschen in ärmeren Ländern?
