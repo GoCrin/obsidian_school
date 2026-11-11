@@ -111,7 +111,9 @@ deny ip any any ! gilt so noch nicht, man muss acl noch an interface hängen
 permit ip 192.168.10.0 0.0.0.255 host 10.0.10.10 eq 80
 permit ip 192.168.10.0 0.0.0.255 host 10.0.10.10 eq 443
 
-access-list 101 permit ip 192.168.10.0 0.0.0.255 host 10.0.10.10 eq 80
+access-list 101 permit ip 192.168.10.0 0.0.0.255 host 10.0.10.10 established
+
+6 permit icmp host 10.0.10.10 192.168.0.0 0.0.255.255 
 ```
 
 
@@ -119,3 +121,5 @@ IP-Tables (Im Router)
 Input: Was mich selbst als Ziel hat 
 Output: Alles was von mir Ausgeht
 Forward: Alles was durch den Router durchgeht
+
+Wenn man als Steam-Server Firewall regeln umgehen will, kann man z.B. seinen Server auf einem well known port (der wahrscheinlich nicht gesperrt ist) wie Port 80 anbieten, und seine eigenen Protokolle auf dem Port verwenden.

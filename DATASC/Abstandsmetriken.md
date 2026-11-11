@@ -44,7 +44,7 @@ Viele Algorithmen reagieren "**allergisch**" auf derartige Unausgewogenheiten!
 
 ==Z-Sore:== (auch Z-Wert, Standard-Scaler)
 $\sigma$ ... Standardabweichung (durchschnittliche Abweichung zum Mittelwert)
-$$Z = \frac{x - \overline{x}}{\sigma}$$
+$$Z = \frac{x_i - \overline{x}}{\sigma}$$
 - Z-Wert
 - Standard-Scaler
 $$\sigma = \sqrt{\frac{1}{n -1} \sum^N_{i=1}(x_i - \overline{x})^2}$$
@@ -130,6 +130,8 @@ Der Algorithmus:
 - Bilder auf Basis ihrer Farbintensitäten bzw. Farbwerte segmentieren
 - zw Anomalieerknnung (= Ausreißererkennung) bei Finanzdaten, im Netzwerkverkehr oder in Produktionsprozessen
 - Analyse von Geodaten, Erdbebendaten, Verarbeitung von Pfalnzendaten, ...
+
+## K-Near
 
 ---
 
