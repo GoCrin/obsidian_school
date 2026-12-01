@@ -7,3 +7,9 @@ Sortierverfahren können grundsätzlich in stabile und instabile Verfahren unter
 | Bubblesort  | O(n)           | O(n²)          | O(n²)          | ja     | ja       |
 | Mergesort   | O(n \* log(n)) | O(n \* log(n)) | O(n \* log(n)) | ja     | nein     |
 | Quicksort   | O(n \* log(n)) | O(n \* log(n)) | O(n²)          | nein   | ja       |
+
+- [Mergesort studyflix](https://studyflix.de/informatik/mergesort-1324)
+- [Quicksort studyflix](https://studyflix.de/informatik/quicksort-1322)
+- [Quicksort ausprobieren](https://algorithmen-lernen.de/quicksort)
+- [Merge ausprobieren](https://algorithmen-lernen.de/mergesort/)
+
