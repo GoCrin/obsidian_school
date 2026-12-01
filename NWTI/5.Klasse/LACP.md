@@ -22,12 +22,23 @@ Als 1. dieses bonding von min. 2 ports machen und dann zu einer bridge hinzufüg
 
 
 
-/interface/bonding/add mode=802.3ad transmit-hash-policy=layer-2-and-3 name=MeinBond
+/interface/bonding/add mode=802.3ad transmit-hash-policy=layer-2-and-3 name=MeinBond slaves=ether1,ether2 lacp-rate=1
+
+/interface/bridge/add name=br
+/interface/bridge/port/add bridge=br interface=MeinBond
 ```
 
 ```
+enable
 conf t
+
+port-channel load-balance src-dst-ip
+
 interface port-channel 10
+	switchport mode access
+	! oder: switchport trunk encapsulation dot1q
+	! switchport mode trunk
+end
 
 int gi0/0
 channel-group 10 mode active

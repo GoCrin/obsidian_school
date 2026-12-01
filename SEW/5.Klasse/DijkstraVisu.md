@@ -11,3 +11,7 @@ private List<...> findPath(Vertex start, Vertex dest)
 private void highLightPath(List<...> nodes)
 private void showResult(List<...> nodes)
 ```
+
+
+Animieren sie das
+

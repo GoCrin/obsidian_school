@@ -1,4 +1,4 @@
-Spanning Tree Protocol (STP)
+# Spanning Tree Protocol (STP)
 
 Was ist der Zentrale Punkt im Netzwerk (Route-Bridge)? Es setzt diesen Punkt zufällig. Priority (vom admin) und mac des switches werden zusammen "gerechnet" (prio concat. mac), und die mit dem niedrigsten Wert wird zur Route-Bridge.
 
@@ -18,7 +18,7 @@ Route-Bridge election
 
 Günstigste Wege zur Route-Bridge werden berechnet.
 
-In einem Netz aus Switches schickt jeder eine BPDU mit seiner Bridge-ID under der **kleinsten Bridge-ID** die dieser Switch jemals bekommen hat. Dadurch findet man die **Route-Bridge** (Switch mit kleinster Bridge-ID). Jetzt wird ein **Spanning Tree** unter Berücksichtigung von **Kantengewichten** ausgehend von der Route-Bridge gebaut.
+In einem Netz aus Switches schickt jeder eine BPDU mit seiner Bridge-ID unter der **kleinsten Bridge-ID** die dieser Switch jemals bekommen hat. Dadurch findet man die **Route-Bridge** (Switch mit kleinster Bridge-ID). Jetzt wird ein **Spanning Tree** unter Berücksichtigung von **Kantengewichten** ausgehend von der Route-Bridge gebaut.
 
 # Bridge-ID
 
@@ -117,10 +117,10 @@ tool/sniffer/packet/print follow
 ```
 
 # RSTP
-Rapid-STP ist schneller deshalb verwendets jeder, es ist aber nicht vlan aware. 
+"**Rapid-STP**" ist schneller deshalb verwendets jeder, es ist aber nicht vlan aware. 
 
 # pvstp
-PER-VLAN Spanning Tree Plus, von cisco und ist vlan aware
+"**PER-VLAN Spanning Tree Plus**" ist von cisco und ist vlan aware
 Macht für jedes Vlan einen eigenen Spannbaum. Zwei probleme sind:
 Bei vielen Vlans muss man viele Spannbäume berechnen -> hohe rechenlast
 Es ist nicht open "source"

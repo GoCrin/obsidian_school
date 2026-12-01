@@ -21,3 +21,24 @@ Arten Netzwerkschnittstellen zu managen:
 - ifup /etc/network/interfaces
 - netplan
 
+local-zfs: ist für die virtuellen Maschinen 
+
+
+Cluster - Create Cluster - Cluster Name: studit-cluster - Cluster Network (sollte produktiv eine eigene physische Verbindung sein)
+
+Join information kopieren, und bei anderem server verwenden um cluster zu joinen
+
+in einem storage - iso images - download from url
+
+
+uefi - gespeichert auf zfs; para virt; 10 gig; 2 Corse; 2gig ram; bridge vmbr0; vlan 17 (ist unter Hardware - Netzwerk ...);
+network console plugin: nach netzwerk config kann man "continue installation using ssh"
+Qemu guest agent: aktiv
+Start at boot (Wenn cluster startet, startet auch die vm): no
+
+bevor man installation fertigstelt: execute shell; pubkey in authorized_keys kopieren; CTRL + D zu verlassen der Shell
+
+RMB - Migrate - auf anderen server
+RMB - Convert to template - RMB - clone: Linked Clone (arbeitet von snapshoot weiter, kann bei großen Daten sinnvoll sein), Full Clone (Macht volle Kopie)
+
+vim /etc/hostname

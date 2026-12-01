@@ -8,7 +8,7 @@ $n$ ... Mögliche Anzahl an Festplatten
 $C_G$ ... Gesamtkapazität
 $c_0$ ... Kapazität einer Festplatte
 
-Arten wie man die Festplatten verbunden werden und redundant speichern.
+Arten wie die Festplatten verbunden werden und redundant speichern.
 
 (JBOD - Just a bunch of disks - schließt nur Festplatten zusammen, ohne Redundanz)
 
